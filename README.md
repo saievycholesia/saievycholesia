@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Olesia 👋
 
-<!--
-**saievycholesia/saievycholesia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Analyst | Project Management background**
 
-Here are some ideas to get you started:
+I am moving from project management into data analytics.
+I am also familiar with warehouse accounting in 1C.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+- Google Data Analytics Certificate (Coursera)
+- Excel Fundamentals (DataCamp)
+
+## Next steps
+SQL, Power BI, Python and portfolio projects
